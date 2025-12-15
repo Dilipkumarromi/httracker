@@ -28,32 +28,32 @@ function App() {
     <div>
       <Routes>
         <Route path="/" element={<LoginPage />} />
-        <Route path="/dashbord" element={<Index />} />
-        <Route path="/admin_profile" element={<Admin_profile />} />
+        <Route path="dashbord" element={<Index />} />
+        <Route path="admin_profile" element={<Admin_profile />} />
         <Route
-          path="/admin_profile_setting"
+          path="admin_profile_setting"
           element={<Admin_profile_setting />}
         />
         <Route
-          path="/admin_profile_activity"
+          path="admin_profile_activity"
           element={<Admin_profile_activity />}
         />
-        <Route path="/student" element={<Student />} />
-        <Route path="/setting" element={<Setting />} />
-        <Route path="/catogories" element={<Catogories />} />
-        <Route path="/course_list" element={<Course />} />
-        <Route path="/instructor_overview" element={<Instructor_overview />} />
-        <Route path="/intructor_list" element={<Instroctor_list />} />
-        <Route path="/intructor_detail" element={<Instructor_detail />} />
-        <Route path="/instructor_payment" element={<Instructo_payment />} />
-        <Route path="/enroll_hist" element={<Enroll_history />} />
-        <Route path="/enroll_student" element={<Enroll_student />} />
-        <Route path="/invoic_list" element={<Invoic_list />} />
-        <Route path="/invoic_detail" element={<Invoic_detail />} />
-        <Route path="/messages" element={<Message />} />
+        <Route path="student" element={<Student />} />
+        <Route path="setting" element={<Setting />} />
+        <Route path="catogories" element={<Catogories />} />
+        <Route path="course_list" element={<Course />} />
+        <Route path="instructor_overview" element={<Instructor_overview />} />
+        <Route path="intructor_list" element={<Instroctor_list />} />
+        <Route path="intructor_detail" element={<Instructor_detail />} />
+        <Route path="instructor_payment" element={<Instructo_payment />} />
+        <Route path="enroll_hist" element={<Enroll_history />} />
+        <Route path="enroll_student" element={<Enroll_student />} />
+        <Route path="invoic_list" element={<Invoic_list />} />
+        <Route path="invoic_detail" element={<Invoic_detail />} />
+        <Route path="messages" element={<Message />} />
       </Routes>
 
-      <Index />
+      {/* <Index /> */}
     </div>
   );
 }
